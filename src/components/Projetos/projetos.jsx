@@ -1,10 +1,11 @@
 import { RiReactjsLine, RiTailwindCssFill } from "react-icons/ri";
 import { BiLogoPostgresql, BiLogoTypescript } from "react-icons/bi";
 import { HoverCard, Text } from "@radix-ui/themes";
-import { SiReactquery } from "react-icons/si";
+import { SiMongodb, SiNestjs, SiReactquery, SiVitest } from "react-icons/si";
 import { FaDocker } from "react-icons/fa";
 import { Separetor } from "../separetor";
 import { TbBrandFramerMotion } from "react-icons/tb";
+import { DiPostgresql } from "react-icons/di";
 
 export function Projetos() {
 	return (
@@ -51,8 +52,61 @@ export function Projetos() {
 					>
 						<div className="w-full h-28 flex sm:flex  flex-col sm:flex-row  gap-5 justify-center items-center ">
 							<div className="w-full h-full flex flex-col justify-center items-center  sm:flex-row gap-5">
-								<span className="h-full flex justify-center items-center text-sm  font-normal text-center text-orange-500 ">
+								<span className="h-full flex justify-center items-center text-sm  font-normal text-center text-yellow-600 ">
 									Em desenvolvimento
+								</span>
+								<img
+									src="./pob-capa.jpeg"
+									alt="imagem de uma projeto realizado"
+									className="w-[220.8px] h-full flex justify-center items-center sm:border-2 rounded-md   sm:border-zinc-600"
+								/>
+								<div className="flex justify-center items-center flex-col">
+									<h2 className="w-80 text-center sm:text-start text-xl font-semibold text-zinc-300">
+										Pob Sync Offshore
+									</h2>
+									<p className="w-80 text-sm text-center sm:text-start font-normal  text-zinc-400">
+										Sistema sincronizador offline-first offshore
+									</p>
+									<ul className="flex w-full justify-center items-center sm:flex sm:justify-start sm:flex-row  gap-2">
+										<li className="flex w-auto sm:justify-start justify-center items-center flex-row gap-2 py-2 ">
+											<BiLogoTypescript
+													title="TypeScript"
+													className="text-4xl p-1 text-blue-500 border-2 border-zinc-600 rounded-md"
+											/>
+										</li>
+										<li className="flex sm:justify-start justify-center items-center flex-row gap-2 py-2 ">
+											<SiNestjs title="NestJs" className="text-4xl p-1 text-red-500 border-2 border-zinc-600 rounded-md "/>
+										</li>
+										<li className="flex sm:justify-start justify-center items-center flex-row gap-2 py-2 ">
+											<SiMongodb title="Mongodb" className="text-4xl p-1 text-green-500 border-2 border-zinc-600 rounded-md "/>
+										</li>
+										<li className="flex sm:justify-start justify-center items-center flex-row gap-2 py-2 ">
+											<BiLogoPostgresql title="PostgreSql" className="text-4xl p-1 text-blue-500 border-2 border-zinc-600 rounded-md "/>
+										</li>
+										<li className="flex sm:justify-start justify-center items-center flex-row gap-2 py-2 ">
+											<SiVitest title="VItest" className="text-4xl p-1 text-green-400 border-2 border-zinc-600 rounded-md "/>
+										</li>
+										<li className="flex sm:justify-start justify-center items-center flex-row gap-2 py-2 ">
+											<FaDocker title="Docker" className="text-4xl p-1 text-blue-500 border-2 border-zinc-600 rounded-md "/>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</a>
+				</div>
+
+				<div className="w-full flex flex-wrap justify-start ">
+					<a
+						href="https://github.com/VictorMtsx/Hotel-Project-system"
+						target="_blank"
+						rel="noreferrer"
+						className="w-full h-28 flex sm:flex  flex-col sm:flex-row  gap-5 justify-center items-center "
+					>
+						<div className="w-full h-28 flex sm:flex  flex-col sm:flex-row  gap-5 justify-center items-center ">
+							<div className="w-full h-full flex flex-col justify-center items-center  sm:flex-row gap-5">
+								<span className="w-auto h-full flex justify-center items-center text-sm  font-normal text-center text-orange-500 ">
+									Pausado
 								</span>
 								<img
 									src="./landingPageHotel.svg"
@@ -88,132 +142,16 @@ export function Projetos() {
 						</div>
 					</a>
 				</div>
-			</div>
-
-			<div className="h- flex flex-col justify-center items-center pt-5 pb-10 gap-10 border-b border-neutral-800">
-				<div className="flex justify-center gap-5">
-					<h1 className="pb-14 text-center text-4xl font-semibold text-zinc-300">
-						Projetos Para fins de conhecimento
-					</h1>
-					<HoverCard.Root>
-						<HoverCard.Trigger>
-							<button
-								type="button"
-								className="w-8 h-8 flex justify-center items-center text-zinc-300 mt-2 border-2 bg-zinc-800 border-zinc-900 hover:bg-zinc-900 border-solid cursor-default rounded-md "
-							>
-								<img src="./about-icon.png" alt="" className="w-6 h-6   " />
-							</button>
-						</HoverCard.Trigger>
-						<HoverCard.Content
-							size="1"
-							maxWidth="240px"
-							className="bg-zinc-600 margin-top-2 border-2 border-zinc-600 border-solid rounded-md p-1"
-						>
-							<Text
-								as="div"
-								size="1"
-								trim="both"
-								className="text-zinc-300 max-w-[340px]"
-							>
-								Nessa sessão voce vai encontrar alguns dos projetos que
-								desenvolvi com ajudas semanas intensivas de estudos. Ex:
-								NextLevelWeek (Rocketseat), FullStackWeek, etc.
-							</Text>
-						</HoverCard.Content>
-					</HoverCard.Root>
-				</div>
-
+				
 				<div className="w-full flex flex-wrap justify-start ">
-					<a
-						href="https://github.com/VictorMtsx/Hotel-Project-system"
-						target="_blank"
-						rel="noreferrer"
-						className="w-full h-28 flex sm:flex  flex-col sm:flex-row  gap-5 justify-center items-center "
-					>
-						<div className="w-full h-28 flex sm:flex  flex-col sm:flex-row  gap-5 justify-center items-center ">
 							<div className="w-full h-full flex flex-col justify-center items-center  sm:flex-row gap-5">
-								<span className="h-full flex justify-center items-center text-sm  font-normal text-center text-orange-500 ">
-									Em desenvolvimento
-								</span>
-								<img
-									src="./Capa.png"
-									alt="imagem de uma projeto realizado"
-									className=" h-full flex justify-center items-center sm:border-2 rounded-md   sm:border-zinc-600"
-								/>
-								<div className="flex justify-center items-center flex-col">
-									<h2 className="w-80 text-center sm:text-start text-xl font-semibold text-zinc-300">
-										Sistema de self-checkout inspirado no Macdonalds
-									</h2>
-									<p className="w-80 text-sm text-center sm:text-start font-normal  text-zinc-400">
-										Aplicação de sistema de self checkout onde podemos fazer
-										pedidos de lanches e aconpanhar a situação dos mesmos em
-										tempo real.
-									</p>
-								</div>
-							</div>
-						</div>
-					</a>
-				</div>
-
-				<Separetor />
-				<div className="w-full flex flex-wrap justify-start opacity-60">
-					<a
-						href="https://github.com/VictorMtsx/"
-						target="_blank"
-						rel="noreferrer"
-						className="w-full h-28 flex sm:flex  flex-col sm:flex-row  gap-5 justify-center items-center "
-					>
-						<div className="w-full h-28 flex sm:flex  flex-col sm:flex-row  gap-5 justify-center items-center ">
-							<div className="w-full h-full flex flex-col justify-center items-center  sm:flex-row gap-5">
-								<span className="w-[128px] h-28 flex justify-center items-center text-sm  font-normal text-cente text-red-500">
-									Pausado
-								</span>
-								<img
-									src="./hotel.svg"
-									alt="imagem de uma projeto realizado"
-									className=" h-full flex justify-center items-center sm:border-2 rounded-md   sm:border-zinc-600"
-								/>
-								<div className="flex justify-center items-center flex-col">
-									<h2 className="w-80 sm:text-start text-center text-xl font-semibold text-zinc-300">
-										Hotel Booking System wireframe
-									</h2>
-									<p className="w-80 sm:text-start text-center text-sm font-normal  text-zinc-400">
-										Aplicação de sistema de reserva de hoteis.
-									</p>
-									<ul className="flex w-full justify-center items-center sm:flex sm:justify-start sm:flex-row  gap-2">
-										<li className="flex w-full sm:justify-start justify-center items-center flex-row gap-2 py-2 ">
-											<RiReactjsLine
-												title="RactJS"
-												className="text-4xl p-1 text-blue-500 border-2 border-zinc-600 rounded-md "
-											/>
-											<RiTailwindCssFill
-												title="TailwindCSS"
-												className="text-4xl p-1 text-cyan-500 border-2 border-zinc-600 rounded-md"
-											/>
-										</li>
-									</ul>
-								</div>
-							</div>
-						</div>
-					</a>
-				</div>
-				<Separetor />
-				<div className="sm:w-full pb-10 sm:pb-0 h-full w-full flex flex-wrap justify-start mb-8">
-					<a
-						href="https://github.com/VictorMtsx/in-orbit "
-						target="_blank"
-						rel="noreferrer"
-						className="w-full h-28 flex sm:flex  flex-col sm:flex-row  gap-5 justify-center items-center"
-					>
-						<div className="w-full h-28 flex sm:flex  flex-col sm:flex-row  gap-5 justify-center items-center ">
-							<div className="w-full h-full flex flex-col justify-center items-center  sm:flex-row gap-5">
-								<span className="w-[128px] h-28 flex justify-center items-center text-sm  font-normal text-cente text-green-500">
+								<span className="w-[128.38px] h-28 flex justify-center items-center text-sm  font-normal text-cente text-green-500">
 									Finalizado
 								</span>
 								<img
 									src="./in-orbit-projeto.svg"
 									alt="imagem de uma projeto realizado"
-									className=" h-full flex justify-center items-center sm:border-2 rounded-md   sm:border-zinc-600"
+									className="w-[220.8px] h-full flex justify-center items-center sm:border-2 rounded-md   sm:border-zinc-600"
 								/>
 								<div className="flex justify-center items-center flex-col">
 									<h2 className="w-80 sm:text-start text-center text-xl font-semibold text-zinc-300">
@@ -262,10 +200,21 @@ export function Projetos() {
 									</ul>
 								</div>
 							</div>
-						</div>
-					</a>
 				</div>
 			</div>
+
+			
+				<div className="sm:w-full pb-10 sm:pb-0 h-full w-full flex flex-wrap justify-start mb-8">
+					<a
+						href="https://github.com/VictorMtsx/in-orbit "
+						target="_blank"
+						rel="noreferrer"
+						className="w-full h-28 flex sm:flex  flex-col sm:flex-row  gap-5 justify-center items-center"
+					>
+						
+					</a>
+				</div>
+			
 		</>
 	);
 }

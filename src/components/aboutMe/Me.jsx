@@ -56,7 +56,7 @@ export function Me() {
 					animate="animate"
 					className="text-xl font-semibold text-transparent bg-gradient-to-r from-pink-500 to-purple-800 bg-clip-text inline-block"
 				>
-					Front-end Developer
+				FullStack Developer
 				</motion.h2>
 				<motion.p
 					variants={VictorDescription(1.2, 1)}
@@ -67,24 +67,9 @@ export function Me() {
 				>
 					Olá, muito prazer! Sou João Victor.
 					<br />
-					Desenvolvedor Front-end com paixão por criar experiências digitais
-					intuitivas e envolventes. Possuo sólida experiência em JavaScript,
-					React e Tailwind CSS, construindo interfaces modernas e responsivas.
-					Embora minha especialidade seja Front-end, possuo um forte interesse
-					em desenvolvimento full-stack, buscando sempre construir soluções
-					completas e escaláveis. Atualmente, estou aprofundando meus
-					conhecimentos em DevOps para otimizar meus processos de
-					desenvolvimento e garantir a qualidade dos meus projetos. Meu inglês
-					está em constante desenvolvimento, e estou sempre buscando
-					oportunidades para praticar e melhorar minhas habilidades de
-					comunicação técnica. Com 18 anos e experiência em desenvolvimento
-					desde os 16, sou proativo e busco constantemente desafios. Um dos meus
-					projetos em andamento é um sistema de reservas de hotéis, onde estou
-					aplicando minhas habilidades em React e Tailwind CSS para criar uma
-					interface intuitiva e moderna. Paralelamente, estou trabalhando no
-					desenvolvimento do backend e na implantação da infraestrutura,
-					utilizando conceitos de DevOps para garantir a escalabilidade e a
-					confiabilidade da aplicação.
+					Desenvolvedor em transição da área de Infraestrutura de TI para Engenharia de Software (Full-Stack / Back-end). Atuo no suporte e gestão de ambientes corporativos, o que me deu uma visão prática de redes, firewalls, containers e disponibilidade — bagagem que hoje aplico no desenvolvimento de sistemas resilientes.<br/>
+					Trabalho com TypeScript, Node.js, NestJS, React, Tailwind CSS, PostgreSQL e MongoDB, e venho aprofundando meus estudos em arquitetura de software, padrões 	de projeto, Docker, Kubernetes (Minikube), Terraform e AWS.<br/>
+					Um dos meus projetos em destaque é o POB-Sync, um sincronizador offline-first voltado a operações offshore com rede intermitente, onde aplico MongoDB Change Streams, BullMQ/Redis, Circuit Breaker e infraestrutura como código. Estou em busca da minha primeira oportunidade como estagiário ou desenvolvedor júnior para contribuir com código limpo, resolução de problemas e aprendizado contínuo.
 				</motion.p>
 			</div>
 		</div>
