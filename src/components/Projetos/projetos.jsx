@@ -45,7 +45,7 @@ export function Projetos() {
 
 				<div className="w-full flex flex-wrap justify-start ">
 					<a
-						href="https://github.com/VictorMtsx/Hotel-Project-system"
+						href="https://github.com/VictorMtsx/Offshore-POB-Sync"
 						target="_blank"
 						rel="noreferrer"
 						className="w-full h-28 flex sm:flex  flex-col sm:flex-row  gap-5 justify-center items-center "
